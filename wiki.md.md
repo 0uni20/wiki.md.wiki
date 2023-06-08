@@ -32,7 +32,7 @@
 #
 ## <span style="color:blue">**QUE ES LOGICA**</span>
 #### La **Lógica** es un término que deriva del griego "Λογικός" (logikê-logikós), que a su vez es "λόγος" (logos), que significa razón.[1] La **Lógica** es la ciencia encargada de estudiar el pensamiento a través de las Formas Mentales. Se considera que Aristóteles fue el que fundó la **Lógica** como un medio de conocimiento o Propedéutica, una herramienta básica para todas las Ciencias[2]
- #### *La **Lógica** según Immanuel Kant es una ciencia formal, es decir, aquella ciencia que estudia las formas del pensamiento prescindiendo de todo contenido.[3] Carl Sagan, en su obra **El mundo y sus demonios,** presenta a la razón y el uso de la lógica como un modelo de causas-efectos encadenados por una transformación, que dada la naturaleza de nuestro universo, es eminentemente termodinámica.
+ #### La **Lógica** según Immanuel Kant es una ciencia formal, es decir, aquella ciencia que estudia las formas del pensamiento prescindiendo de todo contenido.[3] Carl Sagan, en su obra **El mundo y sus demonios,** presenta a la razón y el uso de la lógica como un modelo de causas-efectos encadenados por una transformación, que dada la naturaleza de nuestro universo, es eminentemente termodinámica.
 
 #### La lógica plantea certezas y la razón busca la verdad mediante el uso de certezas descritas por la lógica material.
 
